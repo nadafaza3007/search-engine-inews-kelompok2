@@ -1,0 +1,7 @@
+Flask
+requests
+Sastrawi
+scikit-learn
+pandas
+openpyxl
+numpy
